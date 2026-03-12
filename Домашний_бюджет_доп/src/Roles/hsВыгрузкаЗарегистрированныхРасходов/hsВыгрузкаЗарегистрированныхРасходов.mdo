@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f8524107-60c0-4139-878a-06a7749799b2">
+  <name>hsВыгрузкаЗарегистрированныхРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Hs выгрузка зарегистрированных расходов</value>
+  </synonym>
+</mdclass:Role>

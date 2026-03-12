@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8041b9eb-179c-40ed-a9e9-0d9bb470b5d9">
+  <name>ВыгрузитьЗарегистрированныеРасходы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выгрузить зарегистрированные расходы</value>
+  </synonym>
+  <rootURL>purchase</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="b74b425a-5554-43ee-a1cb-923c06829bf7">
+    <name>getdocs</name>
+    <synonym>
+      <key>ru</key>
+      <value>Getdocs</value>
+    </synonym>
+    <template>/getdoc/{date}/</template>
+    <methods uuid="4a209a9c-3697-4e99-b24d-e259c636191d">
+      <name>getdocs</name>
+      <synonym>
+        <key>ru</key>
+        <value>Getdocs</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>getdocs</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

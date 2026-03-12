@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e889bb3a-df70-434e-972c-9d2ed14c7e1c">
+  <producedTypes>
+    <objectType typeId="74f8381a-3c7d-4300-8eb1-5e3c8ffee0af" valueTypeId="c255102a-a3c9-456e-b79c-cfb800e969c6"/>
+    <refType typeId="14537e1d-7326-4c94-a7d0-9a8bbd7a1869" valueTypeId="4151230b-abe8-4959-95f6-e6f05db08a52"/>
+    <selectionType typeId="c91e588e-ff84-493c-b307-609b3d018782" valueTypeId="1892a5bb-9fd8-4247-aca7-73a48bb7adbb"/>
+    <listType typeId="4223a12f-9798-4431-9999-ba62e6d2083d" valueTypeId="b199bb9b-249f-4ee7-b7ad-7c74148b32ed"/>
+    <managerType typeId="8fd48f43-188a-4197-bdee-c457ea02ef83" valueTypeId="902530d5-7d7d-452f-b941-0f34076f76d6"/>
+  </producedTypes>
+  <name>СтатьиРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статьи расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СтатьиРасходов.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.СтатьиРасходов.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

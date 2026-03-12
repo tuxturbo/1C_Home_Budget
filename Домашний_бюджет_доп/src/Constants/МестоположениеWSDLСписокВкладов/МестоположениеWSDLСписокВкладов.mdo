@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ca7fc4ff-fd37-4415-a207-6c75d77b70ac">
+  <producedTypes>
+    <managerType typeId="56447933-c5a2-4605-8b05-41b76f1bfdcc" valueTypeId="0bdb8d6c-dc4b-44d4-a9ad-3f11cf966d70"/>
+    <valueManagerType typeId="982e2a72-dd44-43ed-ad55-4a125f18c64b" valueTypeId="b881b1a1-b7df-4c2d-87dd-72c76b3e33cd"/>
+    <valueKeyType typeId="5daad071-861c-4f71-a962-d028da16469f" valueTypeId="b3e0c455-fb63-4fa9-8b02-782e25207f15"/>
+  </producedTypes>
+  <name>МестоположениеWSDLСписокВкладов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Местоположение WSDLСписок вкладов</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>300</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

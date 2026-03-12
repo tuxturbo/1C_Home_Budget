@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3aabdde3-cff9-4b41-bddf-a2252f643714">
+  <name>Конфигурация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Домашний бюджет (доп)</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="b5cc606e-c16f-461c-a3c3-1ed93f97b66a"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="ab45eb10-c076-4886-aa23-d0374f49c156"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="e3a0d378-f4a9-4e6d-9470-08cf559d67e9"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="d5a54c99-032d-46b1-8370-ccdce668e970"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="7294619d-c275-4f68-9e63-e0082a15f607"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="4b214cd9-3a8b-4e3d-a0c0-693c438325bd"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="9b5df5f8-e714-4bea-b834-72301534aa0b"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <mainSectionPicture/>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="3dd28e87-9461-42d9-bb50-e3255914908d">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.НастройкаИАдминистрирование</subsystems>
+  <subsystems>Subsystem.Покупки</subsystems>
+  <commonPictures>CommonPicture.РазделПокупки</commonPictures>
+  <commonPictures>CommonPicture.РазделАдминистрирование</commonPictures>
+  <roles>Role.Администратор</roles>
+  <roles>Role.hsВыгрузкаЗарегистрированныхРасходов</roles>
+  <commonModules>CommonModule.ВебСервисыОбщегоНазначенияСервер</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСервер</commonModules>
+  <commonModules>CommonModule.HTTPОбщегоНазначенияСервер</commonModules>
+  <commonModules>CommonModule.СтроковыеФункцииКлиентСервер</commonModules>
+  <commonModules>CommonModule.ОбщегоНазначения</commonModules>
+  <httpServices>HTTPService.ВыгрузитьЗарегистрированныеРасходы</httpServices>
+  <constants>Constant.МестоположениеWSDLСписокВкладов</constants>
+  <constants>Constant.ЛогинВебСписокВкладов</constants>
+  <constants>Constant.ПарольВебСписокВкладов</constants>
+  <constants>Constant.ИмяСервисаВебСписокВкладов</constants>
+  <constants>Constant.ПространствоИменВебСписокВкладов</constants>
+  <constants>Constant.ЗагружатьАрхивныеВклады</constants>
+  <commonForms>CommonForm.СписокВкладов</commonForms>
+  <commonForms>CommonForm.НастройкаИнтеграции</commonForms>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.ЕдиницыИзмерения</catalogs>
+  <catalogs>Catalog.Поставщики</catalogs>
+  <catalogs>Catalog.СтатьиРасходов</catalogs>
+  <documents>Document.РегистрацияРасходов</documents>
+</mdclass:Configuration>

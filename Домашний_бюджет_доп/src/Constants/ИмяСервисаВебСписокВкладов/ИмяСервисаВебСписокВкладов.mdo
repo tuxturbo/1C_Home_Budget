@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94e35011-d8bf-469e-8197-1f6029ad3c10">
+  <producedTypes>
+    <managerType typeId="bdc03bb7-1563-4c11-99a2-b59ed67d8f9b" valueTypeId="50bad714-3018-4462-af85-a99192fba097"/>
+    <valueManagerType typeId="9fa36b7b-ba50-4c67-b09f-64721f3e4a13" valueTypeId="fa7050d9-b1bf-4da4-98b7-cf15b06242c8"/>
+    <valueKeyType typeId="2d4fbd53-bf88-4ad9-b819-995fafaf396e" valueTypeId="3f17cf7c-67d7-474d-b8a1-089376760a0c"/>
+  </producedTypes>
+  <name>ИмяСервисаВебСписокВкладов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Имя сервиса веб список вкладов</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

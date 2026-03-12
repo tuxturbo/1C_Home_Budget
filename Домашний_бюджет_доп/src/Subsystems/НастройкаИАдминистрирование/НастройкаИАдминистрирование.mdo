@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f7ff6924-94c0-42c4-b386-4c78b7aea04f">
+  <name>НастройкаИАдминистрирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка и администрирование</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.РазделАдминистрирование</picture>
+  </picture>
+  <content>CommonForm.НастройкаИнтеграции</content>
+  <subsystems>Справочники</subsystems>
+</mdclass:Subsystem>
