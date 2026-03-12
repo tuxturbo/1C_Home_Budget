@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5eb9fc78-d8f6-4b50-89da-58c17977b54e">
+  <producedTypes>
+    <objectType typeId="5042e859-1471-40c9-91ce-8ffb7debc0f3" valueTypeId="9b02e460-bf1c-4dbe-a194-99de56ad4c5a"/>
+    <managerType typeId="c7d5537b-f51c-4ea5-87f6-6f9d729a2a46" valueTypeId="34fb89cf-d647-4ad6-8c5d-dd6336bcadf7"/>
+  </producedTypes>
+  <name>ЗагрузкаКаталогаКниг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка каталога книг</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаКаталогаКниг.Form.Форма</defaultForm>
+  <tabularSections uuid="de3b4d86-9c7e-4c53-b1a8-329cf21cdeb3">
+    <producedTypes>
+      <objectType typeId="8746e71f-6a30-4e69-bea6-88cab6674016" valueTypeId="b3906fae-bed4-4716-853e-7c78015fd150"/>
+      <rowType typeId="3ee9581f-eef6-4342-99e9-42d30ac8c56a" valueTypeId="56203898-a8fc-4a45-b875-115bedac61b4"/>
+    </producedTypes>
+    <name>СписокКниг</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список книг</value>
+    </synonym>
+    <attributes uuid="5ddc5812-cd05-4f80-aa92-b12501bad3ec">
+      <name>Наименование</name>
+      <synonym>
+        <key>ru</key>
+        <value>Наименование</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>200</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="0a8e449e-462a-42bc-a30f-2f893a11bcc1">
+      <name>Автор</name>
+      <synonym>
+        <key>ru</key>
+        <value>Автор</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="7cbc5019-2cdf-4dd9-a69f-83d93505c244">
+      <name>Издательство</name>
+      <synonym>
+        <key>ru</key>
+        <value>Издательство</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="0fd189b1-3853-411c-8cf1-5d42244d91f5">
+      <name>Год</name>
+      <synonym>
+        <key>ru</key>
+        <value>Год</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+  </tabularSections>
+  <forms uuid="fb014505-9c2d-4fbe-9da6-e7de4022a9d4">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

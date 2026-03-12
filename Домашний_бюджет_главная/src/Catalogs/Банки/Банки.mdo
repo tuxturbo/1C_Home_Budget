@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c6408dd-7a74-413d-995c-9b9814bb37dd">
+  <producedTypes>
+    <objectType typeId="c12fc0ee-2114-403b-b931-ce28d24e4eec" valueTypeId="2357aa53-1cf6-407c-90bb-08d4433eadb5"/>
+    <refType typeId="39a91dcb-1e62-45bd-a7e7-e605c8f74684" valueTypeId="5544aa8b-8327-426e-9d2b-1db6e0c6ef31"/>
+    <selectionType typeId="fc91c47f-366c-4e77-84b1-57e500cedd02" valueTypeId="0ec3d6da-d7f1-42b1-88b2-c4cb23eee76c"/>
+    <listType typeId="724fba60-fd14-4aca-9956-703d0dee5202" valueTypeId="45db6983-397d-4d61-b698-3f720df8e058"/>
+    <managerType typeId="1e01c19c-63a8-4205-b965-35501b8efed7" valueTypeId="85c6e8df-a8f2-4915-b347-21548be7051f"/>
+  </producedTypes>
+  <name>Банки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Банки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Банки.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Банки.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="8d17568b-31d0-42b0-839e-8eb8a9131d98">
+    <name>Действующий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Действующий</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

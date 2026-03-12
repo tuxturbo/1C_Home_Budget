@@ -1,0 +1,12 @@
+<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="deposits">
+	<objectType name="Вклады" ordered="false">
+		<property xmlns:d3p1="deposits" name="Вклад" type="d3p1:Вклад" upperBound="-1" nillable="false" form="Element"/>
+	</objectType>
+	<objectType name="Вклад" ordered="false">
+		<property name="Наименование" type="xs:string" form="Element"/>
+		<property name="Банк" type="xs:string" form="Element"/>
+		<property name="ПроцентнаяСтавка" type="xs:float" form="Element"/>
+		<property name="ПрогнозДохода" type="xs:float"/>
+		<property name="Архивный" type="xs:boolean"/>
+	</objectType>
+</package>

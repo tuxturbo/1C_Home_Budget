@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d22342ad-b08e-44d7-bdad-cfba936c2681">
+  <name>DepositsList</name>
+  <synonym>
+    <key>ru</key>
+    <value>Deposits list</value>
+  </synonym>
+  <namespace>deposits</namespace>
+  <xdtoPackages xsi:type="core:ReferenceValue">
+    <value>XDTOPackage.СписокВкладов</value>
+  </xdtoPackages>
+  <descriptorFileName>DepositsList.1cws</descriptorFileName>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="b55ba1df-997e-4b53-bd87-3545bd96e5d6">
+    <name>ПолучитьСписокВкладов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получить список вкладов</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>Вклады</name>
+      <nsUri>deposits</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>ПолучитьСписокВкладов</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+    <parameters uuid="d35818e6-a520-4881-9a0a-cb38c5d702ca">
+      <name>ВместеСАрхивными</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вместе с архивными</value>
+      </synonym>
+      <xdtoValueType>
+        <name>boolean</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+</mdclass:WebService>

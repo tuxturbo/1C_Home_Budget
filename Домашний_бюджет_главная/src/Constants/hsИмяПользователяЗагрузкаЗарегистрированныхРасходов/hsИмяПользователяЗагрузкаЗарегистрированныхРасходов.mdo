@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="51799793-fdeb-4070-9bb2-3bd0c5506f3f">
+  <producedTypes>
+    <managerType typeId="56c8381a-d0b7-47c2-97fa-d27be91671ae" valueTypeId="be58daa2-f1b8-4897-9d71-c6ab0e8373d1"/>
+    <valueManagerType typeId="11eacb0e-ba33-432b-af7b-3293606a438e" valueTypeId="e3f4339b-cefb-4b24-bbfa-fbc5d0096e81"/>
+    <valueKeyType typeId="0b9a9d60-96ab-4545-99ac-4fee112e1670" valueTypeId="9e90aed3-295b-4c61-95c6-72e080b75d11"/>
+  </producedTypes>
+  <name>hsИмяПользователяЗагрузкаЗарегистрированныхРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Hs имя пользователя загрузка зарегистрированных расходов</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>500</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

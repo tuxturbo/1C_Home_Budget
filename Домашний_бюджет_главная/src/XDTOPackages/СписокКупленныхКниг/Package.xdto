@@ -1,0 +1,9 @@
+<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="bookslist">
+	<objectType name="Книги" ordered="false">
+		<property xmlns:d3p1="bookslist" name="Книга" type="d3p1:Книга" upperBound="-1" nillable="true"/>
+	</objectType>
+	<objectType name="Книга">
+		<property name="Наименование" type="xs:string" nillable="true"/>
+		<property name="ISBN" type="xs:string" nillable="true"/>
+	</objectType>
+</package>

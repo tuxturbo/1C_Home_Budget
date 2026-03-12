@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="431510ec-1d13-46a7-822b-98d553f5e109">
+  <producedTypes>
+    <refType typeId="11c7c822-7900-4bd4-8cb1-9f6eabbdec97" valueTypeId="25782fb1-1613-482a-8d41-e5c296c5380c"/>
+    <listType typeId="019022a2-6e2a-4a70-8ea0-b20862f1223c" valueTypeId="bf95b641-a27e-4472-9ba1-bf601cae9720"/>
+    <managerType typeId="35de4d13-b776-4461-9e28-77bf5db55b41" valueTypeId="fc823446-6fbe-4e68-8140-3710b33afcb0"/>
+  </producedTypes>
+  <name>ВидыБанковскихСчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды банковских счетов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="806dc749-afc8-459c-886b-a13e95f64d60">
+    <name>ДоВостребования</name>
+    <synonym>
+      <key>ru</key>
+      <value>До востребования</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4d3e21b7-978c-4773-8976-8354a97832c7">
+    <name>Вклад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вклад</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="47d6c77c-ce99-4e25-97da-dc6222617143">
+    <name>СчетКарты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Счет карты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fc8137f7-9219-4f28-85ea-998240754d4a">
+    <name>ТекущийСчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий счет</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e8263c28-797c-4b49-aefc-52220f87921a">
+    <name>НакопительныйСчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Накопительный счет</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

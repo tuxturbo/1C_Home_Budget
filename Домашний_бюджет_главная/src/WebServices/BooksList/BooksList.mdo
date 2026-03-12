@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cb5de08d-4147-4050-845d-dcab6bcbc106">
+  <name>BooksList</name>
+  <synonym>
+    <key>ru</key>
+    <value>Books list</value>
+  </synonym>
+  <namespace>http://localhost/bookslist</namespace>
+  <xdtoPackages xsi:type="core:ReferenceValue">
+    <value>XDTOPackage.СписокКупленныхКниг</value>
+  </xdtoPackages>
+  <descriptorFileName>ws1.1cws</descriptorFileName>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="851a0c5e-9217-4ed4-8493-caad6a0ae9aa">
+    <name>ПолучитьСпикокКнигВНаличии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получить спикок книг в наличии</value>
+    </synonym>
+    <xdtoReturningValueType>
+      <name>Книги</name>
+      <nsUri>bookslist</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>ПолучитьСпикокКнигВНаличии</procedureName>
+    <dataLockControlMode>Managed</dataLockControlMode>
+  </operations>
+</mdclass:WebService>

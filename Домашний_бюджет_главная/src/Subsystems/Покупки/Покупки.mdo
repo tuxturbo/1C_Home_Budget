@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0a33f45c-d818-4ca5-a187-10594be4b9e1">
+  <name>Покупки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Покупки</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.РазделПокупки</picture>
+  </picture>
+  <content>CommonPicture.РазделПокупки</content>
+  <content>Document.Покупка</content>
+  <subsystems>РегистрацияРасходов</subsystems>
+  <subsystems>Справочники</subsystems>
+</mdclass:Subsystem>

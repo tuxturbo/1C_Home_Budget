@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d7b3a51f-f7ce-4da9-8d8d-6abd3219ccd1">
+  <name>РегистрацияРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация расходов</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.СтатьиРасходов</content>
+  <content>Document.Покупка</content>
+  <content>DataProcessor.ЗагрузкаЗарегистрированныхРасходов</content>
+  <content>DataProcessor.ЗагрузкаКаталогаКниг</content>
+  <parentSubsystem>Subsystem.Покупки</parentSubsystem>
+</mdclass:Subsystem>

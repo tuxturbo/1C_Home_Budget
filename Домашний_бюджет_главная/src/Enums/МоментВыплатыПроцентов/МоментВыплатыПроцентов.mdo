@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f3632964-cb1e-4284-884e-979eb8e73f29">
+  <producedTypes>
+    <refType typeId="35fb3f2b-a380-487e-b5d2-bb31910fca64" valueTypeId="e1db6b87-85c3-4427-8f5f-ed24ec6cdc95"/>
+    <listType typeId="ab4c16f3-add9-4049-a08e-fc70f49ccc51" valueTypeId="4751d1a1-7665-4023-bd80-caecb72599f1"/>
+    <managerType typeId="7cf474be-18ae-453a-b1bd-22a7dcbf42f4" valueTypeId="181eb951-7123-4104-a415-6e55bbee1058"/>
+  </producedTypes>
+  <name>МоментВыплатыПроцентов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Момент выплаты процентов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="beef5d82-98d0-4a66-bd5f-68956e9d9f1f">
+    <name>ВКонцеСрока</name>
+    <synonym>
+      <key>ru</key>
+      <value>В конце срока</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="48baca99-6076-4983-bead-c2d186866a36">
+    <name>КаждыйМесяц</name>
+    <synonym>
+      <key>ru</key>
+      <value>Каждый месяц</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

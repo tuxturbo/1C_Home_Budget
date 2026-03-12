@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ae9f5158-5677-4be4-a74f-ff9df7e7b9fd">
+  <name>РазделДеньги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Раздел деньги</value>
+  </synonym>
+</mdclass:CommonPicture>

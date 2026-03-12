@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0dcb2ff7-ed1d-4d75-946e-f9690dfde8ed">
+  <producedTypes>
+    <objectType typeId="b961266f-8d3b-4ab6-9478-146b48c54a1a" valueTypeId="2c739cde-b597-464f-bc3c-a8e8c808c555"/>
+    <managerType typeId="8bd20f42-8739-4a9f-89b5-12f21eb5271f" valueTypeId="cefd1eae-3e0b-4707-8136-cbfcb4430ec2"/>
+  </producedTypes>
+  <name>ЗагрузкаЗарегистрированныхРасходов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка зарегистрированных расходов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ЗагрузкаЗарегистрированныхРасходов.Form.Форма</defaultForm>
+  <attributes uuid="38d9f74a-9854-49a6-92b2-cb9240867ef4">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="5554b442-8538-4b0f-8f24-3e5d21da08e1">
+    <producedTypes>
+      <objectType typeId="eb066369-4ac4-4769-9644-e763b1d70b42" valueTypeId="4ecc960e-3e2e-423a-9c49-621019f29551"/>
+      <rowType typeId="077f3e1e-1c65-4275-8224-14d223330ba7" valueTypeId="51ca91f9-90d3-48c4-b3c2-9a0eb6ca4dd7"/>
+    </producedTypes>
+    <name>Документы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы</value>
+    </synonym>
+    <attributes uuid="d5b4104d-5d7d-4897-bdb3-7f71e588225c">
+      <name>КатегорияПокупки</name>
+      <synonym>
+        <key>ru</key>
+        <value>Категория покупки</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.СтатьиРасходов</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="d0c4e7bd-a622-433b-9ed6-41a64fb37a4f">
+      <name>ПоставщикТоваровУслуг</name>
+      <synonym>
+        <key>ru</key>
+        <value>Поставщик товаров услуг</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Поставщики</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="dfd47bd4-8680-472c-858c-9b1c024df322">
+      <name>СуммаДокумента</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма документа</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="5543ccc3-7a12-4ed2-8421-148dbfb98d54">
+      <name>Документ</name>
+      <synonym>
+        <key>ru</key>
+        <value>Документ</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.Покупка</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="d71c1459-3ac5-4719-a615-9187a64e1b98">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

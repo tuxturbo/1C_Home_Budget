@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9d941d26-2bb9-4a31-9573-f77d7d829f3f">
+  <producedTypes>
+    <refType typeId="0cb0b744-792b-4b17-927c-0bff2f282092" valueTypeId="470e2572-c69f-4a19-a9bc-3e2dbe7c8d83"/>
+    <listType typeId="4ea7565c-6dd3-49d9-86f2-322b01a93630" valueTypeId="66151d03-951d-4cbe-8652-d9126998da75"/>
+    <managerType typeId="1639358a-c7fb-4779-8a36-7472c97ac1d5" valueTypeId="4a42d9bf-a41e-4009-956b-a5ca03c96492"/>
+  </producedTypes>
+  <name>ТипНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тип номенклатуры</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="63b3ac44-b503-454c-8c17-ca5fb6a43fed">
+    <name>Книга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Книга</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

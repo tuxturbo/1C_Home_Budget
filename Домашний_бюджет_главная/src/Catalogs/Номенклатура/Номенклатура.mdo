@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a001e350-1ff8-46d1-beaa-0e95fb20fc40">
+  <producedTypes>
+    <objectType typeId="f2db962f-3395-4df5-9494-33562135b62d" valueTypeId="cfd1f6cb-aca4-4511-bfd2-c88f29ba3d31"/>
+    <refType typeId="1336c960-d949-4549-b195-3273edf2fb64" valueTypeId="dc0a495d-27be-4e7b-a477-ad9b46c3cea5"/>
+    <selectionType typeId="9d80babd-754e-4fa1-803d-62a167f594d6" valueTypeId="dcf289ed-82c7-410c-bd1c-441181102a19"/>
+    <listType typeId="c319f1b9-a7ac-49ee-9f55-2367d5c86cb5" valueTypeId="35df415a-fa69-4e8d-8e8d-bed0c1eba414"/>
+    <managerType typeId="abee2ba5-5c05-4fbf-b8c2-6707fa132b44" valueTypeId="21abdd80-08b0-42f4-9d03-1500924f470c"/>
+  </producedTypes>
+  <name>Номенклатура</name>
+  <synonym>
+    <key>ru</key>
+    <value>Номенклатура</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Номенклатура.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="2ea3eb40-4dd7-4fa2-89c9-3102857fe5c5">
+    <name>ТипНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип номенклатуры</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипНоменклатуры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="aec80feb-7286-4c28-a9b6-e1ed8da8eb36">
+    <producedTypes>
+      <objectType typeId="ac9d84d7-d0ac-4c55-822d-131b4f707865" valueTypeId="6f68c0fd-6718-4d67-b424-f44c162a9a71"/>
+      <rowType typeId="2bc917fd-07cc-42c5-9253-7535bee2eaf5" valueTypeId="87f5076e-e5fd-4fe8-92d9-976d2c2ecd33"/>
+    </producedTypes>
+    <name>ХарактеристикиКниги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Характеристики книги</value>
+    </synonym>
+    <attributes uuid="1363f5c1-8bf1-47f3-b96d-d8f46eca0ced">
+      <name>Автор</name>
+      <synonym>
+        <key>ru</key>
+        <value>Автор</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>200</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b93c377a-174b-43a7-b03b-628f52c37b7a">
+      <name>ISBN</name>
+      <synonym>
+        <key>ru</key>
+        <value>ISBN</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>17</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Catalog>

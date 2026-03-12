@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a37579d8-5c6f-449b-a91d-fcb308600fa7">
+  <producedTypes>
+    <managerType typeId="cb01b883-cafa-4b37-92b3-b9dd2cb6c430" valueTypeId="618eea5a-bf12-4a6f-a112-e5d0446ad664"/>
+    <valueManagerType typeId="4002646f-8177-4237-8185-6bb07e65ff4c" valueTypeId="0ea887d8-5667-41fa-91da-4fe247b7afd8"/>
+    <valueKeyType typeId="300c5da6-e9cf-445c-bbcd-2fd4ac2a110b" valueTypeId="dd0ed9a2-8650-40c8-8f88-8d7474131cc7"/>
+  </producedTypes>
+  <name>hsАдресСервераЗагрузкаКаталогаКниг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Hs адрес сервера загрузка каталога книг</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

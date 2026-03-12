@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="525ff64c-89a4-40d2-bd72-aec1aa9caf1e">
+  <name>СписокКупленныхКниг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Список купленных книг</value>
+  </synonym>
+  <namespace>bookslist</namespace>
+</mdclass:XDTOPackage>

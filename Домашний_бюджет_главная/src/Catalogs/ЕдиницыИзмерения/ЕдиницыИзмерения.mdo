@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e687d071-445c-426e-a089-a54064f19974">
+  <producedTypes>
+    <objectType typeId="eb5e8f2f-75cf-47bf-965a-9e756cbc9d39" valueTypeId="1a9033b4-3fe0-4d78-bfbc-44ed9cbeec79"/>
+    <refType typeId="8f065683-a3fc-4c88-98e1-e9c5bc8fb3aa" valueTypeId="1f618c24-c1b9-4a52-bc5b-7709f2440fdd"/>
+    <selectionType typeId="ef171923-b9e2-4e58-9052-4248d195a593" valueTypeId="67a90ad9-5426-4350-97cd-ad7ee823f8c5"/>
+    <listType typeId="9d9cb820-ad18-4a3a-a4c0-89d6f7465e7c" valueTypeId="19a0726b-fa43-47e1-9b84-c85602c6a76f"/>
+    <managerType typeId="79f8d109-6c95-453a-ba7f-d63df87a33a1" valueTypeId="214e6496-ab54-4a36-88b0-a0f7c0583fa1"/>
+  </producedTypes>
+  <name>ЕдиницыИзмерения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Единицы измерения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЕдиницыИзмерения.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ЕдиницыИзмерения.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

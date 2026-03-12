@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7608fe5d-ac1a-4080-8c1a-c397550e9b1f">
+  <name>Конфигурация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Домашний бюджет (главная)</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="31644828-a97a-4727-81b0-7ececea27a91"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="5adc6490-2dc6-4a93-b697-727db796efd0"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="cf6e7f99-258b-43c8-bd42-bc0d7988348a"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="2d8be707-8c1a-4f1c-9d3e-a1171a80373a"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="639078c4-6d84-46f0-af84-b4cae4271378"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="1cb40a3c-2d6e-42bd-a0de-0a6667b36bcd"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="20e86cdf-d27b-424a-bd55-4bb54f740bd0"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <mainSectionPicture/>
+  <defaultStyle>Style.Стиль1</defaultStyle>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="d66b39af-7ba7-45f3-a6fd-c49499dfee6e">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Покупки</subsystems>
+  <subsystems>Subsystem.ДенежныеСредства</subsystems>
+  <subsystems>Subsystem.НастройкиИАдминистрирование</subsystems>
+  <styles>Style.Стиль1</styles>
+  <commonPictures>CommonPicture.РазделГлавное</commonPictures>
+  <commonPictures>CommonPicture.РазделПокупки</commonPictures>
+  <commonPictures>CommonPicture.РазделДеньги</commonPictures>
+  <commonPictures>CommonPicture.РазделАдминистрирование</commonPictures>
+  <commonPictures>CommonPicture.ОбщаяКартинка1</commonPictures>
+  <roles>Role.Администратор</roles>
+  <roles>Role.wsСписокВкладов</roles>
+  <roles>Role.wsСписокКниг</roles>
+  <commonModules>CommonModule.HTTPОбщегоНазначенияСервер</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСервер</commonModules>
+  <commonModules>CommonModule.ОбщегоНазначения</commonModules>
+  <xDTOPackages>XDTOPackage.СписокВкладов</xDTOPackages>
+  <xDTOPackages>XDTOPackage.СписокКупленныхКниг</xDTOPackages>
+  <webServices>WebService.DepositsList</webServices>
+  <webServices>WebService.BooksList</webServices>
+  <constants>Constant.hsАдресСервераЗагрузкаКаталогаКниг</constants>
+  <constants>Constant.hsАдресРесурсаЗагрузкаКаталогаКниг</constants>
+  <constants>Constant.hsИмяПользователяЗагрузкаКаталогаКниг</constants>
+  <constants>Constant.hsПарольЗагрузкаКаталогаКниг</constants>
+  <constants>Constant.hsАдресСервераЗагрузкаЗарегистрированныхРасходов</constants>
+  <constants>Constant.hsАдресРесурсаЗагрузкаЗарегистрированныхРасходов</constants>
+  <constants>Constant.hsИмяПользователяЗагрузкаЗарегистрированныхРасходов</constants>
+  <constants>Constant.hsПарольЗагрузкаЗарегистрированныхРасходов</constants>
+  <commonForms>CommonForm.НастройкаИнтеграции</commonForms>
+  <catalogs>Catalog.БанковскиеСчета</catalogs>
+  <catalogs>Catalog.Банки</catalogs>
+  <catalogs>Catalog.СтатьиРасходов</catalogs>
+  <catalogs>Catalog.Поставщики</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.ЕдиницыИзмерения</catalogs>
+  <catalogs>Catalog.КаталогКниг</catalogs>
+  <documents>Document.Покупка</documents>
+  <enums>Enum.ВидыБанковскихСчетов</enums>
+  <enums>Enum.МоментВыплатыПроцентов</enums>
+  <enums>Enum.ТипНоменклатуры</enums>
+  <dataProcessors>DataProcessor.ЗагрузкаЗарегистрированныхРасходов</dataProcessors>
+  <dataProcessors>DataProcessor.ЗагрузкаКаталогаКниг</dataProcessors>
+</mdclass:Configuration>

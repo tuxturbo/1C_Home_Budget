@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d76b2ddb-ce8d-429e-a371-5111a81847f8">
+  <name>НастройкиИнтеграции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки интеграции</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonForm.НастройкаИнтеграции</content>
+  <parentSubsystem>Subsystem.НастройкиИАдминистрирование</parentSubsystem>
+</mdclass:Subsystem>
